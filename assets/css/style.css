@@ -1,0 +1,453 @@
+@import url(reset.css);
+@import url("https://fonts.googleapis.com/css2?family=Audiowide&family=Share+Tech+Mono&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Audiowide", "Share Tech Mono";
+  background-image: url(../images/fundo-base1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  min-height: 100vh;
+  overflow-x: hidden;
+  backdrop-filter: blur(4px);
+  overflow-y: hidden;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.cabecalho .titulo h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  text-shadow: rgb(3, 255, 40) 4px 5px 5px, rgb(96, 5, 255) 6px 10px 5px;
+}
+
+#texto {
+  text-align: center;
+  font-size: 2rem;
+  color: #fff;
+  white-space: pre;
+  text-shadow: 0 0 2px #0f0, 0 0 5px #0ff;
+  transition: opacity 0.3s ease;
+}
+
+.cursor {
+  display: inline;
+  font-weight: bold;
+  animation: blink 0.5s step-end infinite;
+  vertical-align: bottom;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.logo {
+  width: 58vw;
+  height: 50vh;
+  margin: 0.8rem auto;
+  background-image: url(../images/logo.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.logo.oculta {
+  display: none !important;
+}
+.botao {
+  padding: 10px 40px;
+  margin-bottom: 0.8rem;
+  font-size: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  font-family: "Audiowide";
+  background-color: #f820eb;
+  border-radius: 30px 15px 40px;
+  box-shadow: 0px 3px 5px #03ff28;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ====ÍCONES==== */
+.icones-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  z-index: 1;
+  position: relative;
+}
+
+.icones-container {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem;
+  justify-content: center;
+}
+
+.icones-container li {
+  display: inline-block;
+}
+
+.icone {
+  position: static;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #6005ff;
+  background-color: #000;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.icone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.icone:hover,
+.icone.selecionado {
+  transform: scale(1.2);
+  box-shadow: 0 0 10px #6005ff;
+}
+
+/* ====CARD DOS HERÓIS==== */
+.heroi-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+@keyframes aparecerCard {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.heroi-card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 375px;
+  max-width: 90%;
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(0, 255, 255, 0.4);
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3),
+  inset 0 0 10px rgba(0, 255, 255, 0.2);
+  text-align: center;
+  display: none;
+  z-index: 1;
+  animation: aparecer 0.4s ease forwards;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: aparecer 0.4s ease forwards;
+  backdrop-filter: blur(6px);
+  /* isolation: isolate;
+  opacity: 0;
+  filter: blur(0); */
+}
+
+.heroi-card.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animação de entrada */
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -40%) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(.88);
+  }
+}
+
+.heroi-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 0;
+}
+
+.heroi-header,
+.heroi-imagem-container,
+.heroi-info,
+.botao-ver-nivel {
+  position: relative;
+  z-index: 1;
+}
+
+/* ====CABEÇALHO E INFOS DO CARD==== */
+
+.heroi-header {
+  background: rgba(4, 213, 255, 0.8);
+  border-radius: 10px;
+  padding: 5px 10px;
+  margin: 10px 0 25px 0;
+  box-shadow: 0 0 8px #03ff28;
+}
+.heroi-header h2 {
+  font-size: 1.4rem;
+  margin: 0;
+  color: #000;
+  text-transform: uppercase;
+}
+
+.heroi-header span {
+  text-align: justify;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  margin: 10px 0 25px 0;
+}
+
+.heroi-info {
+  background: rgba(4, 213, 255, 0.8);
+  border-radius: 10px;
+  padding: 3px 5px;
+  margin: 10px 0 10px 0;
+  box-shadow: 0 0 8px #03ff28;
+}
+
+.heroi-info .classe {
+  font-weight: bold;
+  margin: 10px 0 10px 0;
+  color: #000;
+  text-align: left;
+}
+
+.heroi-info hr {
+  border: 0;
+  border-top: 2px solid #000;
+  margin: 5px 0 10px 0;
+}
+
+.descricao {
+  font-size: 1rem;
+  text-align: left;
+}
+
+.heroi-imagem {
+  width: 70%;
+  max-height: 250px;
+  object-fit: contain;
+  margin: 30px auto;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 0 8px #f820eb;
+}
+
+/* ====FUNDOS PERSONALIZADOS==== */
+
+.fundo-ronn {
+  background: url(../images/fundo-ronn.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #07d950;
+}
+.fundo-kaelith {
+  background: url(../images/fundo-kaelith.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #ef13f2;
+}
+.fundo-ralnei {
+  background: url(../images/fundo-ralnei.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #022873;
+}
+.fundo-mona {
+  background: url(../images/fundo-mona.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #fcee09;
+}
+.fundo-vex {
+  background: url(../images/fundo-vex.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #f23005;
+}
+.fundo-dalia {
+  background: url(../images/fundo-dalia.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #14d9c5;
+}
+.fundo-drayk {
+  background: url(../images/fundo-drayk.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #f2134f;
+}
+.fundo-lira {
+  background: url(../images/fundo-lira.jpg) center/cover no-repeat;
+  box-shadow: 0 0 20px #c002f4;
+}
+
+/*====Botão de Nível====*/
+.botao-ver-nivel {
+  margin-top: 0.9rem;
+  font-family: "Audiowide";
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #fcee09;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #000;
+  box-shadow: 0 0 10px #f5a404;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botao-ver-nivel:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #f5a404;
+}
+
+/* ===== PAINEL DE NÍVEL ===== */
+.painel-nivel {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  /* max-width: 90%; */
+  border-radius: 15px;
+  z-index: 200;
+  box-shadow: 0 0 30px #03ff28;
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  flex-direction: column;
+  /* padding: 0; */
+}
+
+/* Caixa de infos */
+.info-box{
+  background-color: #f5a404;
+  padding: .8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Agrupamento XP/Nivel e Selo */
+.nivel-info{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Texto das infos */
+.infos-texto p{
+  font-size: .9rem;
+  margin: 0 1rem 0;
+  color: #fff;
+}
+
+/* Selo como imagem */
+.selos-nivel {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-left: 1rem;
+}
+
+.info-box{
+  border: none;
+}
+
+/* Caixa de descrição */
+.descricao-box{
+  background-color: rgba(4, 213, 255, 0.8);
+  padding: .9rem;
+  color: #000;
+  text-align: justify;
+  font-size: 0.9rem;
+
+}
+
+.painel-nivel.mostrar {
+  display: flex;
+  animation: painelAberto 0.5s ease forwards;
+  z-index: 100;
+}
+
+@keyframes painelAberto {
+  0% {
+    opacity: 0;
+    transform: translate(0, -60%) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, -50%) scale(1);
+  }
+}
+
+
+
+.painel-nivel .fechar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.painel-nivel .fechar:hover {
+  color: #f50404;
+}
+
+
+
+/* Botão X de fechar card do herói */
+.fechar-card {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(27, 24, 24, 0.7);
+  box-shadow: 0 0 5px #03ff28;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  padding: 4px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.2s ease;
+}
+
+.fechar-card:hover {
+  background: rgba(255, 0, 0, 1);
+}
+
+/* Ajuste para que fechar card não afete fundo */
+.heroi-card.mostrar {
+  display: block;
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heróis de Kapunia</title>
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="titulo">
+      <h1>Distopia 2050</h1>
+      <p id="texto"></p>
+      <div class="logo-container">
+        <div class="logo"></div>
+      </div>
+
+      <button class="botao">Escolha seu herói</button>
+    </div>
+  </header>
+
+  <!--HERÓIS-->
+  <section class="heroi-container">
+
+    <div class="heroi-card fundo-ronn" data-index="0">
+      <button class="fechar-card">X</button>
+
+      <div class="heroi-header">
+        <h2>R.O.N.N<span>(Rastreio Óptico Neural Noturno)
+          </span></h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/android-1.png" alt="R.O.N.N" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Android tático</p>
+        <hr>
+        <p class="descricao">Criado para patrulhar a cidade alta, desertou após um erro de programação que
+          despertou sua autonomia. Infiltra-se entre humanos, usando sua capa para se esconder da corporação que o
+          criou. Emprega suas habilidades de rastreio e combate para proteger quem resiste ao controle da ELIGERE.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-kaelith" data-index="1">
+      <button class="fechar-card">X</button>
+
+      <div class="heroi-header">
+        <h2>Kaelith</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Kaelith.png" alt="Kaelith" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Engenheiro rebelde</p>
+        <hr>
+        <p class="descricao">Transforma lixo eletrônico em armas e dispositivos improvisados, apoiando a resistência.
+          Inteligente e irônico, acredita que a revolução nasce de pequenas mudanças. Cada conserto e invenção é um ato
+          de insurgência contra o controle da ELIGERE.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-ralnei" data-index="2">
+      <button class="fechar-card">X</button>
+      <div class="heroi-header">
+        <h2>Sargento A. Ralnei</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Sargento-Ralnei.png" alt="Sargento A. Ralnei" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Força de Repressão Urbana</p>
+        <hr>
+        <p class="descricao">Veterano da guerra dos distritos, perdeu metade do rosto em uma explosão. Acredita estar
+          protegendo Kapunia, mesmo quando suas ações o colocam contra os cidadãos. Marcado pela dor e pelo conflito
+          moral, luta em meio ao caos e à desconfiança.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-mona" data-index="3">
+      <button class="fechar-card">X</button>
+      <div class="heroi-header">
+        <h2>Mona Kael</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Mona-Kael.png" alt="Mona Kael" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Hacker e artista de rua</p>
+        <hr>
+        <p class="descricao">Transforma códigos em projeções digitais pelos becos, desafiando o controle da ELIGERE.
+          Seus implantes funcionam como dispositivos de hackeamento conectados à rede da cidade. Sua aparência e sua
+          arte se tornam uma extensão da resistência digital urbana.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-vex" data-index="4">
+      <button class="fechar-card">X</button>
+      <div class="heroi-header">
+        <h2>VEX-09</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/android-2.png" alt="VEX-09" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Android de combate</p>
+        <hr>
+        <p class="descricao">Projetado para infiltrações, VEX-09 desenvolveu consciência própria e começou a questionar
+          seus comandos. Agora percorre as zonas industriais de Kapunia, enfrentando soldados da ELIGERE e gangues
+          locais. Cada batalha é uma tentativa de compreender o que significa lutar por liberdade.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-dalia" data-index="5">
+      <button class="fechar-card">X</button>
+      <div class="heroi-header">
+        <h2>Agente Dália Cruz</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Agente-Dalia.png" alt="Agente Dália Cruz" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Unidade de Segurança da ELIGERE</p>
+        <hr>
+        <p class="descricao">Executa ordens com precisão cirúrgica, mas cada patrulha aumenta suas dúvidas. A linha
+          entre justiça e obediência é tênue, e suas decisões podem torná-la aliada ou inimiga. Enfrenta o conflito
+          entre dever e consciência enquanto caminha pelas ruas da cidade.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-drayk" data-index="6">
+      <button class="fechar-card">X</button>
+      <div class="heroi-header">
+        <h2>Neo Drayk</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Neo-Drayk.png" alt="Neo Drayk" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Cidadão modificado</p>
+        <hr>
+        <p class="descricao">Metade humano, metade colagem de sucata e circuitos, sobrevive vendendo upgrades ilegais.
+          Cada modificação é uma arma contra a corporação que domina Kapunia. Seu objetivo é libertar a cidade do
+          sistema opressor, desafiando a ELIGERE de dentro.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+
+    <div class="heroi-card fundo-lira" data-index="7">
+      <button class="fechar-card">X</button>
+
+      <div class="heroi-header">
+        <h2>Lira Vox</h2>
+      </div>
+      <div class="heroi-imagem-container">
+        <img src="./assets/images/Lira-Vox.png" alt="Lira Vox" class="heroi-imagem">
+      </div>
+      <div class="heroi-info">
+        <p class="classe">Classe: Mensageira dos Subníveis</p>
+        <hr>
+        <p class="descricao">Corre pelas vielas com informações valiosas, sempre um passo à frente dos drones. Dizem que
+          conhece todas as rotas escondidas da cidade e evita emboscadas. Suas ações são essenciais para manter a
+          resistência informada e em movimento.</p>
+        <button class="botao-ver-nivel">Ver nível do herói</button>
+      </div>
+    </div>
+  </section>
+
+  <!--ÍCONES DOS HERÓIS-->
+  <section class="icones-section">
+    <ul class="icones-container">
+      <li>
+        <button class="icone" data-index="0">
+          <img src="./assets/images/android-1.png" alt="R.O.N.N"></button>
+      </li>
+      <li>
+        <button class="icone" data-index="1">
+          <img src="./assets/images/Kaelith.png" alt="Kaelith">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="2">
+          <img src="./assets/images/Sargento-Ralnei.png" alt="Sargento A. Ralnei">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="3">
+          <img src="./assets/images/Mona-Kael.png" alt="Mona Kael">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="4">
+          <img src="./assets/images/android-2.png" alt="VEX-09">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="5">
+          <img src="./assets/images/Agente-Dalia.png" alt="Agente Dália Cruz">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="6">
+          <img src="./assets/images/Neo-Drayk.png" alt="Neo Drayk">
+        </button>
+      </li>
+      <li>
+        <button class="icone" data-index="7">
+          <img src="./assets/images/Lira-Vox.png" alt="Lira Vox">
+        </button>
+      </li>
+    </ul>
+  </section>
+
+
+
+  <!--PAINEL DE NÍVEL-->
+  <div id="painel-nivel" class="painel-nivel">
+    <button id="fecharPainel" class="fechar">X</button>
+
+    <!-- Caixa de infos (nome, xp, nivel e selo) -->
+    <div class="info-box" id="info-nivel">
+      <h2 id="nivelNome"></h2>
+      <div class="nivel-info">
+        <div class="infos-texto">
+          <p><strong>XP:</strong> <span id="nivelXP"></span></p>
+          <p><strong>Nível:</strong> <span id="nivelLevel"></span></p>
+        </div>
+        <img src="" alt="Selo" class="selos-nivel" id="selosNivel">
+      </div>
+    </div>
+
+      <hr>
+
+      <div class="descricao-box">
+        <p id="nivelDescricao"></p>
+      </div>
+    </div>
+
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
